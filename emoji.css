@@ -104,6 +104,9 @@
   color: #fff;
 }
 
+/* 광고가 비어 있을 때 남는 여백을 줄인다 */
+.ad-slot { margin: 18px auto; }
+
 /* 검색 영역 바로 뒤 첫 섹션은 조금 띄운다 */
 .tool + .section,
 .tool + .results,
