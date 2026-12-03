@@ -13,7 +13,8 @@ SITE = "이모지 상자"
 HOST = "https://emoji.niceluckydays.com"
 PUB = "ca-pub-7905972440351261"
 GA_ID = os.environ.get("GA_ID", "")
-BUILD_DATE = "2026-12-03"
+BUILD_DATE = "2026-12-04"
+CSS_VER = "2026-12-04a"
 OUT = os.path.dirname(os.path.abspath(__file__))
 
 # ---------------------------------------------------------------- 데이터 합치기
@@ -158,8 +159,8 @@ def head(title, desc, keywords, path, og_desc, extra_head="", og_image=True, og_
 <meta name="twitter:description" content="{esc(og_desc)}">
 
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23a44e63'/%3E%3Ctext x='32' y='45' font-size='32' text-anchor='middle'%3E%E2%9C%A8%3C/text%3E%3C/svg%3E">
-<link rel="stylesheet" href="styles.css?v={BUILD_DATE}">
-<link rel="stylesheet" href="emoji.css?v={BUILD_DATE}">
+<link rel="stylesheet" href="styles.css?v={CSS_VER}">
+<link rel="stylesheet" href="emoji.css?v={CSS_VER}">
 
 <!-- Google AdSense -->
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={PUB}" crossorigin="anonymous"></script>
