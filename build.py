@@ -14,7 +14,7 @@ HOST = "https://emoji.niceluckydays.com"
 PUB = "ca-pub-7905972440351261"
 GA_ID = os.environ.get("GA_ID", "")
 BUILD_DATE = "2026-12-04"
-CSS_VER = "2026-12-04a"
+CSS_VER = "2026-12-04b"
 OUT = os.path.dirname(os.path.abspath(__file__))
 
 # ---------------------------------------------------------------- 데이터 합치기
@@ -358,7 +358,7 @@ home_body = f"""
   <section class="hero container">
     <div class="hero-inner">
       <h1>특수이모지·특수문자 모음</h1>
-      <p>카톡 프로필, 인스타 바이오, 디스코드 닉네임에 붙여 넣을 이모지를 모았습니다. 누르면 바로 복사되고 아래 조합함에 차곡차곡 쌓입니다. 여러 개를 이어 붙여 한 번에 복사하거나, 투명 배경 PNG로 저장할 수도 있습니다.</p>
+      <p>카톡·인스타·디스코드에 붙여 넣을 이모지입니다. 누르면 복사되고 아래 조합함에 쌓이며, 여러 개를 이어 붙이거나 투명 PNG로 저장할 수 있습니다.</p>
       <div class="hero-tags">
         <span>회원가입 없음</span>
         <span>설치 없음</span>

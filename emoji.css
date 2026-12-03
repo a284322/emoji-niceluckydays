@@ -540,6 +540,7 @@ body.has-tray { padding-bottom: 150px; }
   .hero p { font-size: 16.5px; line-height: 1.6; }
   .hero-tags { gap: 6px; margin-top: 0; }
   .hero-tags span { padding: 6px 11px; font-size: 14.5px; }
+  .hero-tags span:nth-child(n+3) { display: none; }
   .section-head h2 { font-size: 21px; }
   .results-head h2 { font-size: 19px; }
   .site-nav {
