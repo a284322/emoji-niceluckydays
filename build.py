@@ -14,7 +14,7 @@ HOST = "https://emoji.niceluckydays.com"
 PUB = "ca-pub-7905972440351261"
 GA_ID = os.environ.get("GA_ID", "")
 BUILD_DATE = "2026-12-04"
-CSS_VER = "2026-12-04b"
+CSS_VER = "2026-12-04c"
 OUT = os.path.dirname(os.path.abspath(__file__))
 
 # ---------------------------------------------------------------- 데이터 합치기

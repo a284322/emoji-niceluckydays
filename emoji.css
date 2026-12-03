@@ -104,6 +104,11 @@
   color: #fff;
 }
 
+/* 검색 영역 바로 뒤 첫 섹션은 조금 띄운다 */
+.tool + .section,
+.tool + .results,
+.tool + .container { margin-top: 18px; }
+
 /* ---------- 이모지 카드 ---------- */
 .grid-emoji {
   display: grid;
