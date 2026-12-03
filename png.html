@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PNG 무료 이모지 다운로드 – 투명 배경 512px</title>
+<meta name="description" content="원하는 이모지를 골라 투명 배경 PNG(128·256·512px)로 저장하세요. 설치나 회원가입 없이 브라우저에서 바로 만들어집니다.">
+<meta name="keywords" content="PNG무료이모지, 이모지 PNG, 투명 배경 이모지, 이모지 다운로드, 무료 이모지 이미지, 하트 PNG, 이모지 저장">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="author" content="이모지 상자">
+<meta name="theme-color" content="#fbf5ec">
+<link rel="canonical" href="https://emoji.niceluckydays.com/png.html">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="이모지 상자">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="PNG 무료 이모지 다운로드 – 투명 배경 512px">
+<meta property="og:description" content="이모지를 골라 투명 배경 PNG로 저장합니다. 128·256·512px, 회원가입 없이 무료.">
+<meta property="og:url" content="https://emoji.niceluckydays.com/png.html">
+<meta property="og:image" content="https://emoji.niceluckydays.com/assets/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:image" content="https://emoji.niceluckydays.com/assets/og-cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="PNG 무료 이모지 다운로드 – 투명 배경 512px">
+<meta name="twitter:description" content="이모지를 골라 투명 배경 PNG로 저장합니다. 128·256·512px, 회원가입 없이 무료.">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23a44e63'/%3E%3Ctext x='32' y='45' font-size='32' text-anchor='middle'%3E%E2%9C%A8%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css?v=2026-12-03">
+<link rel="stylesheet" href="emoji.css?v=2026-12-03">
+
+<!-- Google AdSense -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7905972440351261" crossorigin="anonymous"></script>
+
+</head>
+<body>
+<a class="skip-link" href="#main">본문으로 바로가기</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html" aria-label="이모지 상자 홈">
+      <span class="brand-mark" aria-hidden="true">✨</span>
+      <span>이모지 상자</span>
+    </a>
+    <nav class="site-nav" aria-label="이모지 메뉴">
+      <a href="index.html">전체</a><a href="heart.html">하트</a><a href="face.html">표정</a><a href="star.html">별·꽃</a><a href="winter.html">겨울</a><a href="sns.html">인스타</a><a href="kaomoji.html">카오모지</a><a href="deco.html">구분선</a><a href="png.html" class="is-active" aria-current="page">PNG</a>
+    </nav>
+    <a class="header-jump" href="https://tools.niceluckydays.com/" aria-label="생활 계산기 사이트로 이동">계산기 <span aria-hidden="true">→</span></a>
+  </div>
+</header>
+<main id="main">
+
+  <section class="hero container">
+    <div class="hero-inner">
+      <h1>PNG 무료 이모지</h1>
+      <p>이모지를 고르면 투명 배경 PNG로 바로 저장됩니다. 설치도 회원가입도 없고, 그림은 브라우저 안에서만 만들어져 어디로도 전송되지 않습니다.</p>
+      <div class="hero-tags"><span>투명 배경</span><span>128·256·512px</span><span>바로 다운로드</span><span>무료</span></div>
+    </div>
+  </section>
+
+  <section class="section container" aria-label="PNG로 저장하기">
+    <div class="studio" id="pngStudio">
+      <div class="studio-preview">
+        <div class="studio-canvas-wrap">
+          <canvas id="pngCanvas" width="512" height="512" aria-label="선택한 이모지 미리보기"></canvas>
+        </div>
+        <p class="studio-name" id="pngName">위에서 이모지를 골라 주세요</p>
+        <div class="studio-sizes" role="group" aria-label="PNG 크기">
+          <button type="button" class="size-btn" data-size="128">128px</button>
+          <button type="button" class="size-btn" data-size="256">256px</button>
+          <button type="button" class="size-btn is-active" data-size="512">512px</button>
+        </div>
+        <button type="button" class="btn btn-primary btn-lg" id="pngSave" disabled>PNG로 저장</button>
+        <p class="studio-note">배경은 투명합니다. 저장한 파일은 다운로드 폴더에 들어갑니다.</p>
+      </div>
+      <div class="studio-picker">
+        <div class="search-row">
+          <label class="sr-only" for="pq">PNG로 만들 이모지 찾기</label>
+          <input id="pq" type="search" class="search-input" placeholder="이모지 이름으로 찾기 (예: 하트, 별)" autocomplete="off">
+        </div>
+        <div class="grid-emoji" id="pngGrid"><button type="button" class="ec" data-id="15" aria-label="😍 복사"><span class="ec-g" aria-hidden="true">😍</span><span class="ec-n">하트 눈</span></button><button type="button" class="ec" data-id="16" aria-label="🥰 복사"><span class="ec-g" aria-hidden="true">🥰</span><span class="ec-n">하트 세 개</span></button><button type="button" class="ec" data-id="8" aria-label="😂 복사"><span class="ec-g" aria-hidden="true">😂</span><span class="ec-n">눈물 나게 웃음</span></button><button type="button" class="ec" data-id="7" aria-label="🤣 복사"><span class="ec-g" aria-hidden="true">🤣</span><span class="ec-n">바닥 구르며 웃음</span></button><button type="button" class="ec" data-id="83" aria-label="😭 복사"><span class="ec-g" aria-hidden="true">😭</span><span class="ec-n">엉엉 우는 얼굴</span></button><button type="button" class="ec" data-id="76" aria-label="🥺 복사"><span class="ec-g" aria-hidden="true">🥺</span><span class="ec-n">애처로운 눈</span></button><button type="button" class="ec" data-id="12" aria-label="😊 복사"><span class="ec-g" aria-hidden="true">😊</span><span class="ec-n">수줍은 미소</span></button><button type="button" class="ec" data-id="65" aria-label="😎 복사"><span class="ec-g" aria-hidden="true">😎</span><span class="ec-n">선글라스</span></button><button type="button" class="ec" data-id="6" aria-label="😅 복사"><span class="ec-g" aria-hidden="true">😅</span><span class="ec-n">식은땀 웃음</span></button><button type="button" class="ec" data-id="41" aria-label="🙄 복사"><span class="ec-g" aria-hidden="true">🙄</span><span class="ec-n">눈 굴리기</span></button><button type="button" class="ec" data-id="149" aria-label="❤️ 복사"><span class="ec-g" aria-hidden="true">❤️</span><span class="ec-n">빨간 하트</span></button><button type="button" class="ec" data-id="164" aria-label="💕 복사"><span class="ec-g" aria-hidden="true">💕</span><span class="ec-n">하트 두 개</span></button><button type="button" class="ec" data-id="168" aria-label="💖 복사"><span class="ec-g" aria-hidden="true">💖</span><span class="ec-n">반짝이는 하트</span></button><button type="button" class="ec" data-id="161" aria-label="💔 복사"><span class="ec-g" aria-hidden="true">💔</span><span class="ec-n">깨진 하트</span></button><button type="button" class="ec" data-id="169" aria-label="💘 복사"><span class="ec-g" aria-hidden="true">💘</span><span class="ec-n">화살 맞은 하트</span></button><button type="button" class="ec" data-id="150" aria-label="🩷 복사"><span class="ec-g" aria-hidden="true">🩷</span><span class="ec-n">분홍 하트</span></button><button type="button" class="ec" data-id="167" aria-label="💗 복사"><span class="ec-g" aria-hidden="true">💗</span><span class="ec-n">커지는 하트</span></button><button type="button" class="ec" data-id="184" aria-label="♡ 복사"><span class="ec-g" aria-hidden="true">♡</span><span class="ec-n">빈 하트</span></button><button type="button" class="ec" data-id="183" aria-label="♥️ 복사"><span class="ec-g" aria-hidden="true">♥️</span><span class="ec-n">하트 기호</span></button><button type="button" class="ec" data-id="192" aria-label="✨ 복사"><span class="ec-g" aria-hidden="true">✨</span><span class="ec-n">반짝반짝</span></button><button type="button" class="ec" data-id="189" aria-label="⭐ 복사"><span class="ec-g" aria-hidden="true">⭐</span><span class="ec-n">별</span></button><button type="button" class="ec" data-id="190" aria-label="🌟 복사"><span class="ec-g" aria-hidden="true">🌟</span><span class="ec-n">반짝이는 별</span></button><button type="button" class="ec" data-id="204" aria-label="🌸 복사"><span class="ec-g" aria-hidden="true">🌸</span><span class="ec-n">벚꽃</span></button><button type="button" class="ec" data-id="207" aria-label="🌹 복사"><span class="ec-g" aria-hidden="true">🌹</span><span class="ec-n">장미</span></button><button type="button" class="ec" data-id="218" aria-label="🍀 복사"><span class="ec-g" aria-hidden="true">🍀</span><span class="ec-n">네잎클로버</span></button><button type="button" class="ec" data-id="203" aria-label="🌈 복사"><span class="ec-g" aria-hidden="true">🌈</span><span class="ec-n">무지개</span></button><button type="button" class="ec" data-id="308" aria-label="🔥 복사"><span class="ec-g" aria-hidden="true">🔥</span><span class="ec-n">불</span></button><button type="button" class="ec" data-id="310" aria-label="🎉 복사"><span class="ec-g" aria-hidden="true">🎉</span><span class="ec-n">파티</span></button><button type="button" class="ec" data-id="273" aria-label="🎁 복사"><span class="ec-g" aria-hidden="true">🎁</span><span class="ec-n">선물</span></button><button type="button" class="ec" data-id="268" aria-label="🎄 복사"><span class="ec-g" aria-hidden="true">🎄</span><span class="ec-n">크리스마스트리</span></button><button type="button" class="ec" data-id="259" aria-label="❄️ 복사"><span class="ec-g" aria-hidden="true">❄️</span><span class="ec-n">눈송이</span></button><button type="button" class="ec" data-id="264" aria-label="⛄ 복사"><span class="ec-g" aria-hidden="true">⛄</span><span class="ec-n">눈사람2</span></button><button type="button" class="ec" data-id="309" aria-label="💯 복사"><span class="ec-g" aria-hidden="true">💯</span><span class="ec-n">백 점</span></button><button type="button" class="ec" data-id="135" aria-label="👍 복사"><span class="ec-g" aria-hidden="true">👍</span><span class="ec-n">좋아요</span></button><button type="button" class="ec" data-id="145" aria-label="🙏 복사"><span class="ec-g" aria-hidden="true">🙏</span><span class="ec-n">기도</span></button><button type="button" class="ec" data-id="131" aria-label="👏 복사"><span class="ec-g" aria-hidden="true">👏</span><span class="ec-n">박수</span></button><button type="button" class="ec" data-id="139" aria-label="🫶 복사"><span class="ec-g" aria-hidden="true">🫶</span><span class="ec-n">하트 손</span></button><button type="button" class="ec" data-id="140" aria-label="🫰 복사"><span class="ec-g" aria-hidden="true">🫰</span><span class="ec-n">손가락 하트</span></button><button type="button" class="ec" data-id="345" aria-label="🎵 복사"><span class="ec-g" aria-hidden="true">🎵</span><span class="ec-n">음표</span></button><button type="button" class="ec" data-id="315" aria-label="☕ 복사"><span class="ec-g" aria-hidden="true">☕</span><span class="ec-n">커피</span></button><button type="button" class="ec" data-id="331" aria-label="🍓 복사"><span class="ec-g" aria-hidden="true">🍓</span><span class="ec-n">딸기</span></button><button type="button" class="ec" data-id="318" aria-label="🐶 복사"><span class="ec-g" aria-hidden="true">🐶</span><span class="ec-n">강아지</span></button><button type="button" class="ec" data-id="319" aria-label="🐱 복사"><span class="ec-g" aria-hidden="true">🐱</span><span class="ec-n">고양이</span></button><button type="button" class="ec" data-id="328" aria-label="🦋 복사"><span class="ec-g" aria-hidden="true">🦋</span><span class="ec-n">나비</span></button><button type="button" class="ec" data-id="228" aria-label="★ 복사"><span class="ec-g" aria-hidden="true">★</span><span class="ec-n">꽉 찬 별</span></button><button type="button" class="ec" data-id="229" aria-label="☆ 복사"><span class="ec-g" aria-hidden="true">☆</span><span class="ec-n">빈 별(큰)</span></button></div>
+        <p class="studio-count" id="pnpCount">인기 46가지 · <a href="index.html">전체 이모지에서 고르기</a></p>
+      </div>
+    </div>
+  </section>
+
+  <div class="container">
+    <div class="ad-slot" aria-label="광고">
+      <ins class="adsbygoogle"
+           style="display:block"
+           data-ad-client="ca-pub-7905972440351261"
+           data-ad-slot="2808135239"
+           data-ad-format="auto"
+           data-full-width-responsive="true"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+    </div>
+  </div>
+
+  <section class="section container prose">
+    <h2>어디에 쓰나요</h2>
+    <p>유튜브 썸네일에 큰 이모지 하나 얹을 때, PPT 장표에 표시를 넣을 때, 블로그 글 사이에 구분 아이콘을 넣을 때 씁니다. 배경이 투명해서 어떤 색 위에 올려도 흰 테두리가 생기지 않습니다.</p>
+    <p>저장은 브라우저에서 캔버스에 이모지를 그려 PNG로 만드는 방식입니다. 그래서 그림이 서버로 가지 않고, 남는 파일도 없습니다. 인터넷이 잠깐 끊겨도 이미 열어 둔 화면에서는 저장이 됩니다.</p>
+    <p>크기는 512px을 권합니다. 카톡 프로필이나 작은 아이콘처럼 작게 쓰는 곳은 128px이면 충분하고, 인쇄물에 넣을 정도의 크기는 아닙니다. 이모지는 원래 글자라서 확대하면 가장자리가 조금 부드러워집니다.</p>
+  </section>
+
+  <section class="section container">
+    <div class="section-head"><h2>전체 이모지에서 고르기</h2><p>분류 페이지에서도 카드를 누른 뒤 'PNG 저장'을 쓰면 됩니다.</p></div>
+    <div class="related-links">
+      <a href="heart.html">하트</a><a href="face.html">표정·눈물</a><a href="star.html">별·꽃</a>
+      <a href="winter.html">겨울·크리스마스</a><a href="sns.html">인스타·카톡</a>
+    </div>
+  </section>
+
+  <section class="section container" aria-labelledby="faqTitle"><div class="section-head"><h2 id="faqTitle">자주 묻는 질문</h2></div><div class="faq-list"><details class="faq-item"><summary>저장한 PNG 화질은 어떤가요.</summary><div class="faq-a"><p><p>512×512, 256×256, 128×128 중에서 고를 수 있습니다. 유튜브 썸네일이나 PPT에는 512px, 카톡 프로필이나 작은 아이콘에는 128~256px이면 충분합니다.</p></p></div></details><details class="faq-item"><summary>배경이 정말 투명한가요.</summary><div class="faq-a"><p><p>네. 흰 바탕을 칠하지 않고 그려서 배경이 비어 있습니다. 저장한 파일을 어두운 배경에 올려 보면 투명한지 바로 확인할 수 있습니다.</p></p></div></details><details class="faq-item"><summary>모양이 휴대폰과 다르게 나와요.</summary><div class="faq-a"><p><p>PNG는 지금 쓰고 계신 기기의 폰트로 그립니다. 아이폰에서 저장하면 애플 이모지, 안드로이드나 윈도우에서는 그 기기의 이모지 모양이 됩니다. 다른 모양을 원하면 그 기기에서 저장해야 합니다.</p></p></div></details><details class="faq-item"><summary>상업적으로 써도 되나요.</summary><div class="faq-a"><p><p>이모지 그림의 디자인은 애플·구글·삼성 등 폰트 제작사의 것입니다. 개인 용도로는 자유롭게 쓰지만, 상업적 사용은 각 회사 약관을 확인하세요.</p></p></div></details><details class="faq-item"><summary>한 번에 여러 개를 저장할 수 있나요.</summary><div class="faq-a"><p><p>한 번에 하나씩 저장됩니다. 여러 개가 필요하면 이모지를 바꿔 가며 저장하거나, 조합함에 담아 둔 뒤 하나씩 저장하세요.</p></p></div></details></div></section>
+
+</main>
+<section class="cross-promo" aria-label="함께 쓰는 사이트">
+  <div class="container cross-promo-inner">
+    <div>
+      <p class="cross-promo-title">이모지 붙이고, 남는 건 계산과 머리 식히기</p>
+      <p class="cross-promo-desc">연말정산·자동차세·실업급여 계산기, 2027 신년운세, 설치 없이 하는 두뇌 게임까지 — 같은 방식으로 무료입니다.</p>
+    </div>
+    <a class="cross-promo-btn" href="https://tools.niceluckydays.com/">계산기 사이트 →</a>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div>
+        <p class="footer-title">이모지 상자</p>
+        <p class="footer-desc">복사해서 바로 쓰는 특수이모지·특수문자 모음</p>
+      </div>
+      <a class="footer-tools" href="https://tools.niceluckydays.com/">생활 계산기 보기 →</a>
+    </div>
+    <nav class="footer-nav" aria-label="이모지 페이지">
+      <a href="index.html">전체 이모지</a><a href="heart.html">하트</a><a href="face.html">표정·눈물</a><a href="star.html">별·꽃</a><a href="winter.html">겨울·크리스마스</a><a href="sns.html">인스타·카톡</a><a href="kaomoji.html">카오모지</a><a href="deco.html">구분선</a><a href="png.html">PNG 저장</a>
+      <a href="about.html">사이트 소개</a>
+      <a href="privacy.html">개인정보처리방침</a>
+    </nav>
+    <nav class="footer-nav footer-nav--family" aria-label="함께 쓰는 사이트">
+      <a href="https://tools.niceluckydays.com/">생활·세금 계산기 8종</a><a href="https://tools.niceluckydays.com/car-tax.html">자동차세 연납</a><a href="https://fortune.niceluckydays.com/">2027 신년운세·토정비결</a><a href="https://game.niceluckydays.com/">두뇌 건강 게임 5종</a><a href="https://money.niceluckydays.com/">머니가이드랩</a><a href="https://issue.niceluckydays.com/">이슈 브리핑</a>
+    </nav>
+    <p class="copyright">© 2026 이모지 상자 · 문의 <a href="mailto:a284322@gmail.com">a284322@gmail.com</a></p>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="tray" id="tray" aria-label="내 조합함">
+  <div class="container tray-inner">
+    <div class="tray-top">
+      <p class="tray-title"><strong>내 조합함</strong> <span id="trayCount">0개</span></p>
+      <div class="tray-actions">
+        <button type="button" class="btn btn-primary btn-sm" id="trayCopy">이어 붙여 복사</button>
+        <button type="button" class="btn btn-outline btn-sm" id="trayPng">PNG 저장</button>
+        <button type="button" class="tray-clear" id="trayClear">비우기</button>
+      </div>
+    </div>
+    <div class="tray-chips" id="trayChips"></div>
+  </div>
+</div>
+<script src="nav.js"></script>
+<script src="emoji-data.js"></script>
+<script src="app.js"></script>
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "저장한 PNG 화질은 어떤가요.", "acceptedAnswer": {"@type": "Answer", "text": "<p>512×512, 256×256, 128×128 중에서 고를 수 있습니다. 유튜브 썸네일이나 PPT에는 512px, 카톡 프로필이나 작은 아이콘에는 128~256px이면 충분합니다.</p>"}}, {"@type": "Question", "name": "배경이 정말 투명한가요.", "acceptedAnswer": {"@type": "Answer", "text": "<p>네. 흰 바탕을 칠하지 않고 그려서 배경이 비어 있습니다. 저장한 파일을 어두운 배경에 올려 보면 투명한지 바로 확인할 수 있습니다.</p>"}}, {"@type": "Question", "name": "모양이 휴대폰과 다르게 나와요.", "acceptedAnswer": {"@type": "Answer", "text": "<p>PNG는 지금 쓰고 계신 기기의 폰트로 그립니다. 아이폰에서 저장하면 애플 이모지, 안드로이드나 윈도우에서는 그 기기의 이모지 모양이 됩니다. 다른 모양을 원하면 그 기기에서 저장해야 합니다.</p>"}}, {"@type": "Question", "name": "상업적으로 써도 되나요.", "acceptedAnswer": {"@type": "Answer", "text": "<p>이모지 그림의 디자인은 애플·구글·삼성 등 폰트 제작사의 것입니다. 개인 용도로는 자유롭게 쓰지만, 상업적 사용은 각 회사 약관을 확인하세요.</p>"}}, {"@type": "Question", "name": "한 번에 여러 개를 저장할 수 있나요.", "acceptedAnswer": {"@type": "Answer", "text": "<p>한 번에 하나씩 저장됩니다. 여러 개가 필요하면 이모지를 바꿔 가며 저장하거나, 조합함에 담아 둔 뒤 하나씩 저장하세요.</p>"}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://emoji.niceluckydays.com/"}, {"@type": "ListItem", "position": 2, "name": "PNG 무료 이모지", "item": "https://emoji.niceluckydays.com/png.html"}]}</script>
+</body>
+</html>
