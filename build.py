@@ -32,7 +32,7 @@ for cat, lst in GROUPS:
         it = {
             "c": ch,
             "n": name,
-            "kw": [w for w in kw.split()] + CAT_BASE_KW[cat].split(),
+            "kw": [w for w in kw.split()] + CAT_BASE_KW[cat].split() + ["특수이모지", "특수문자", "이모지"],
             "cats": [cat],
             "g": cat,
         }
@@ -41,7 +41,8 @@ for cat, lst in GROUPS:
 
 for i, it in enumerate(items, start=1):
     it["i"] = i
-    it["t"] = "text" if (it["g"] in ("kao", "deco") or all(0x3130 <= ord(c) <= 0x318F for c in it["c"])) else "emoji"
+    colorful = any(ch == "\ufe0f" or ord(ch) >= 0x1F000 for ch in it["c"])
+    it["t"] = "emoji" if colorful else ("text" if (it["g"] in ("kao", "deco") or all(0x3130 <= ord(c) <= 0x318F for c in it["c"])) else "emoji")
     it["k"] = " ".join(dict.fromkeys(it["kw"]))
 
 # 인기
