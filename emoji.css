@@ -531,9 +531,11 @@ body.has-tray { padding-bottom: 150px; }
 /* ---------- 반응형 ---------- */
 @media (max-width: 900px) {
   .cat-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .studio { grid-template-columns: 1fr; }
-  .studio-preview { position: static; }
-  .studio-canvas-wrap { max-width: 200px; }
+  .studio { grid-template-columns: 1fr; padding: 16px; gap: 16px; }
+  .studio-preview { position: static; padding: 14px; gap: 9px; }
+  .studio-canvas-wrap { max-width: 152px; }
+  .studio-note { display: none; }
+  .studio-preview .btn { min-height: 50px; font-size: 17px; }
 }
 
 @media (max-width: 640px) {
