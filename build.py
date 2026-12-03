@@ -376,8 +376,6 @@ home_body = f"""
     {chips_html("all")}
   </section>
 
-  {ad_slot()}
-
   <section class="section container" aria-labelledby="popTitle">
     <div class="section-head">
       <h2 id="popTitle">지금 많이 찾는 특수이모지</h2>
@@ -386,6 +384,8 @@ home_body = f"""
     {grid(pop_items, "mixed")}
     <p class="grid-foot">전체 <strong>{len(items)}</strong>가지 · 분류는 아래에서 고를 수 있습니다</p>
   </section>
+
+  {ad_slot()}
 
   <section class="section container" aria-labelledby="catTitle">
     <div class="section-head">
@@ -631,8 +631,6 @@ for p in CAT_PAGES:
     </div>
     {chips_html(p["key"])}
   </section>
-
-  {ad_slot()}
 {sec_html}
 
   <section class="section container">
