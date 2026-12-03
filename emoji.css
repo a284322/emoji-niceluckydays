@@ -31,7 +31,7 @@
 /* ---------- 검색 + 분류 칩 ---------- */
 .tool {
   position: sticky;
-  top: var(--header-h);
+  top: calc(var(--family-bar-h) + var(--header-h));
   z-index: 45;
   padding-top: 8px;
   padding-bottom: 10px;
@@ -457,7 +457,7 @@ body.has-tray { padding-bottom: 150px; }
 }
 .studio-preview {
   position: sticky;
-  top: calc(var(--header-h) + 12px);
+  top: calc(var(--family-bar-h) + var(--header-h) + 12px);
   display: grid;
   gap: 12px;
   justify-items: center;
@@ -543,8 +543,8 @@ body.has-tray { padding-bottom: 150px; }
 
 @media (max-width: 640px) {
   .site-header { position: static; }
-  .tool { top: 0; box-shadow: 0 6px 16px -14px rgba(74, 55, 40, .5); }
-  .hero { padding: 14px 0 2px; }
+  .tool { top: var(--family-bar-h); box-shadow: 0 6px 16px -14px rgba(74, 55, 40, .5); }
+  .hero { padding: 14px 16px 2px; }
   .hero-inner { gap: 10px; }
   .hero h1 { font-size: 27px; letter-spacing: -.03em; }
   .hero p { font-size: 16.5px; line-height: 1.6; }

@@ -14,7 +14,7 @@ HOST = "https://emoji.niceluckydays.com"
 PUB = "ca-pub-7905972440351261"
 GA_ID = os.environ.get("GA_ID", "")
 BUILD_DATE = "2026-12-04"
-CSS_VER = "2026-12-04h"
+CSS_VER = "2026-12-04i"
 OUT = os.path.dirname(os.path.abspath(__file__))
 
 # ---------------------------------------------------------------- 데이터 합치기
@@ -170,8 +170,7 @@ def head(title, desc, keywords, path, og_desc, extra_head="", og_image=True, og_
 
 FAMILY_BAR = """<nav class="family-bar" aria-label="같은 곳에서 만든 무료 사이트">
   <div class="container family-bar-inner">
-    <a href="https://tools.niceluckydays.com/"><span class="fb-ico" aria-hidden="true">🛠️</span>스마트툴즈</a>
-    <a href="https://tools.niceluckydays.com/calculator.html"><span class="fb-ico" aria-hidden="true">🧮</span>계산기</a>
+    <a href="https://tools.niceluckydays.com/"><span class="fb-ico" aria-hidden="true">🧮</span>계산기</a>
     <a href="https://fortune.niceluckydays.com/"><span class="fb-ico" aria-hidden="true">🔮</span>운세</a>
     <a href="https://game.niceluckydays.com/"><span class="fb-ico" aria-hidden="true">🧠</span>게임</a>
     <a href="https://emoji.niceluckydays.com/" class="is-current" aria-current="page"><span class="fb-ico" aria-hidden="true">✨</span>이모지</a>
