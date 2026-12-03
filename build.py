@@ -14,7 +14,7 @@ HOST = "https://emoji.niceluckydays.com"
 PUB = "ca-pub-7905972440351261"
 GA_ID = os.environ.get("GA_ID", "")
 BUILD_DATE = "2026-12-04"
-CSS_VER = "2026-12-04i"
+CSS_VER = "2026-12-04j"
 OUT = os.path.dirname(os.path.abspath(__file__))
 
 # ---------------------------------------------------------------- 데이터 합치기
@@ -174,6 +174,7 @@ FAMILY_BAR = """<nav class="family-bar" aria-label="같은 곳에서 만든 무�
     <a href="https://fortune.niceluckydays.com/"><span class="fb-ico" aria-hidden="true">🔮</span>운세</a>
     <a href="https://game.niceluckydays.com/"><span class="fb-ico" aria-hidden="true">🧠</span>게임</a>
     <a href="https://emoji.niceluckydays.com/" class="is-current" aria-current="page"><span class="fb-ico" aria-hidden="true">✨</span>이모지</a>
+    <a href="https://text.niceluckydays.com/"><span class="fb-ico" aria-hidden="true">✍️</span>글자수</a>
   </div>
 </nav>"""
 
