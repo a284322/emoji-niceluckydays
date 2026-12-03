@@ -14,7 +14,7 @@ HOST = "https://emoji.niceluckydays.com"
 PUB = "ca-pub-7905972440351261"
 GA_ID = os.environ.get("GA_ID", "")
 BUILD_DATE = "2026-12-04"
-CSS_VER = "2026-12-04e"
+CSS_VER = "2026-12-04f"
 OUT = os.path.dirname(os.path.abspath(__file__))
 
 # ---------------------------------------------------------------- 데이터 합치기
@@ -168,12 +168,26 @@ def head(title, desc, keywords, path, og_desc, extra_head="", og_image=True, og_
 </head>"""
 
 
+FAMILY_BAR = """<nav class="family-bar" aria-label="같은 곳에서 만든 무료 사이트">
+  <div class="container family-bar-inner">
+    <a href="https://tools.niceluckydays.com/"><span class="fb-ico" aria-hidden="true">🛠️</span>스마트툴즈</a>
+    <a href="https://tools.niceluckydays.com/calculator.html"><span class="fb-ico" aria-hidden="true">🧮</span>계산기</a>
+    <a href="https://fortune.niceluckydays.com/"><span class="fb-ico" aria-hidden="true">🔮</span>운세</a>
+    <a href="https://game.niceluckydays.com/"><span class="fb-ico" aria-hidden="true">🧠</span>게임</a>
+    <a href="https://emoji.niceluckydays.com/" class="is-current" aria-current="page"><span class="fb-ico" aria-hidden="true">✨</span>이모지</a>
+  </div>
+</nav>"""
+
+
 def header(active):
     nav = []
     for href, label, key in NAV:
         cls = ' class="is-active" aria-current="page"' if key == active else ""
         nav.append(f'<a href="{href}"{cls}>{label}</a>')
     return f"""<a class="skip-link" href="#main">본문으로 바로가기</a>
+
+<!-- 패밀리 사이트 이동 바 -->
+{FAMILY_BAR}
 
 <header class="site-header">
   <div class="container header-inner">
@@ -417,6 +431,8 @@ home_body = f"""
     <p>PNG로 저장한 파일은 배경이 투명한 512×512 이미지입니다. 기기 폰트로 그린 그림이라 애플 기기에서는 애플 이모지, 안드로이드에서는 구글 이모지 모양이 됩니다. 썸네일이나 PPT에 넣을 때 이 차이를 염두에 두세요.</p>
   </section>
 
+  {ad_slot("2808135239")}
+
   {faq_block(home_faq)}
 """
 
@@ -644,6 +660,8 @@ for p in CAT_PAGES:
     <div class="related-links">{related}</div>
   </section>
 
+  {ad_slot("2808135239")}
+
   {faq_block(p["faq"])}
 """
     html_out = shell(
@@ -717,6 +735,8 @@ png_body = f"""
       <a href="winter.html">겨울·크리스마스</a><a href="sns.html">인스타·카톡</a>
     </div>
   </section>
+
+  {ad_slot("2808135239")}
 
   {faq_block(png_faq)}
 """
