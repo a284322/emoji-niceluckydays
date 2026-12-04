@@ -14,7 +14,7 @@ HOST = "https://emoji.niceluckydays.com"
 PUB = "ca-pub-7905972440351261"
 GA_ID = os.environ.get("GA_ID", "")
 BUILD_DATE = "2026-12-04"
-CSS_VER = "2026-12-04k"
+CSS_VER = "2026-12-04m"
 OUT = os.path.dirname(os.path.abspath(__file__))
 
 # ---------------------------------------------------------------- 데이터 합치기
@@ -285,6 +285,20 @@ FAMILY = [
 ]
 
 
+COUPANG_BANNER = '''<section class="coupang-banner" aria-label="쿠팡 골드박스 특가 안내">
+  <div class="container">
+    <a class="coupang-banner-inner" href="https://link.coupang.com/a/jcfRvK0oFg" target="_blank" rel="sponsored noopener noreferrer">
+      <div class="cb-copy">
+        <span class="cb-eyebrow">🛍️ 쿠팡 골드박스</span>
+        <span class="cb-title">오늘의 특가, 여기서 바로 보세요</span>
+        <span class="cb-desc">매일 바뀌는 골드박스 특가 상품을 쿠팡에서 바로 확인할 수 있어요.</span>
+      </div>
+      <span class="cb-btn">특가 보러 가기 →</span>
+    </a>
+    <p class="cb-disclosure">이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+  </div>
+</section>'''
+
 def footer():
     fam = "".join('<a href="%s">%s</a>' % (u, esc(t)) for u, t in FAMILY)
     pages = "".join(
@@ -302,6 +316,8 @@ def footer():
     <a class="cross-promo-btn" href="https://tools.niceluckydays.com/">계산기 사이트 →</a>
   </div>
 </section>
+
+{COUPANG_BANNER}
 
 <footer class="site-footer">
   <div class="container">
