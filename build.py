@@ -888,6 +888,13 @@ def write(name, text):
             text = text.replace('</head>', '  <link rel="stylesheet" href="reading-guide.css?v=20261214">\n</head>')
             text = text.replace('</body>', '<script src="reading-guide.js?v=20261214"></script>\n</body>')
             text = text.replace('src="app.js"', 'src="app.js?v=20261214"')
+        # 12월 쿠팡 파트너스 시범 운영. 지정한 페이지에만 한 곳씩 표시한다.
+        partner_before = {'index.html': '<section class="section container prose" aria-labelledby="guideTitle">', 'png.html': '<section class="section container">\n    <div class="section-head"><h2>전체 이모지에서 고르기'}.get(name)
+        if partner_before:
+            if text.count(partner_before) != 1:
+                raise ValueError("광고 위치 확인 필요 " + name)
+            text = text.replace('</head>', '<link rel="stylesheet" href="partner-feature.css?v=261214">\n' + '</head>')
+            text = text.replace(partner_before, '<aside id="nld-partner" aria-label="쿠팡 파트너스 광고" hidden></aside>\n<script defer src="partner-feature.js?v=261214"></script>\n' + partner_before)
         f.write(text)
     print("wrote", name, len(text))
 
