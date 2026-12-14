@@ -174,6 +174,7 @@
       a.download = name;
       document.body.appendChild(a);
       a.click();
+      if (studio && current === d) document.dispatchEvent(new Event('nld:png'));
       document.body.removeChild(a);
       setTimeout(function () { URL.revokeObjectURL(url); }, 4000);
       toast('PNG로 저장했어요 (' + (size || 512) + '×' + (size || 512) + ')');
@@ -380,6 +381,7 @@
   var currentSize = 512;
 
   function selectForPng(d, card) {
+    document.dispatchEvent(new Event('nld:clear'));
     current = d;
     if (pngName) pngName.textContent = d.c + '  ' + d.n;
     if (pngSave) pngSave.disabled = false;
