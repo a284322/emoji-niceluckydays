@@ -325,6 +325,25 @@ def footer():
 </footer>"""
 
 
+deco_sample = '''  <section class="section container prose" aria-labelledby="sample-deco-title">
+    <h2 id="sample-deco-title">소개글과 게시물에 구분선 넣기</h2>
+    <p>필요한 예시를 줄바꿈까지 선택해 복사하세요. 휴대폰에서는 문장을 길게 눌러 선택 범위를 조절할 수 있습니다.</p>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:1rem">
+      <div class="prose-block" style="margin:0">
+        <h3>프로필 · 소개와 연락처 나누기</h3>
+        <p style="padding:1em;background:var(--paper);border-radius:var(--radius-sm);user-select:text">주말마다 빵을 굽는 수아<br>── ♡ ──<br>수업 문의는 메시지로 주세요</p>
+        <p>한 줄 소개 아래에 짧은 선을 넣어 연락 방법이 바로 보이게 했습니다.</p>
+      </div>
+      <div class="prose-block" style="margin:0">
+        <h3>게시물 · 모임 안내와 준비물 나누기</h3>
+        <p style="padding:1em;background:var(--paper);border-radius:var(--radius-sm);user-select:text">토요일 오전 10시 산책 모임<br>도서관 정문에서 만나요<br>─────<br>① 편한 신발<br>② 마실 물</p>
+        <p>시간과 장소 다음에 선을 긋고, 챙길 물건은 하나씩 번호를 붙였습니다.</p>
+      </div>
+    </div>
+  </section>
+
+'''
+
 def shell(title, desc, keywords, path, og_desc, body, active, faqs=None, ld_extra="", extra_head=""):
     return (
         head(title, desc, keywords, path, og_desc, extra_head=extra_head, og_type="article" if path in ("about.html", "privacy.html") else "website")
@@ -651,7 +670,7 @@ for p in CAT_PAGES:
   </section>
 {sec_html}
 
-  <section class="section container">
+{deco_sample if p["path"] == "deco.html" else ""}  <section class="section container">
     <div class="section-head"><h2>이렇게 쓰세요</h2></div>
     <div class="prose">{prose_html}</div>
   </section>
@@ -721,6 +740,46 @@ png_body = f"""
   </section>
 
   {ad_slot("2808135239")}
+
+  <section class="section container prose" aria-labelledby="sample-png-title">
+    <h2 id="sample-png-title">😍 글자로 복사할 때와 PNG로 저장할 때</h2>
+    <p><strong>글자 예시</strong>　오늘도 고마워요 😍</p>
+    <p>글자로 붙이면 문장과 함께 크기가 바뀌고, 상대방 기기에 따라 표정이 조금 달라질 수 있습니다. PNG로 보내면 저장할 때의 그림이 그대로 보입니다.</p>
+    <p>아래는 같은 😍를 저장 기능과 같은 방식으로 그린 예시입니다. 각 변을 원본의 ¼ 크기로 표시했습니다. 바둑판은 투명한 부분입니다.</p>
+    <div id="sample-png-row" style="display:flex;gap:1rem;flex-wrap:wrap;align-items:flex-end;justify-content:space-evenly;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius-sm);padding:1rem">
+      <figure style="margin:0;text-align:center;min-width:0">
+        <canvas width="128" height="128" aria-label="하트 눈 표정 128픽셀" style="display:block;margin:0 auto .5em;width:32px;max-width:100%;height:auto;background:repeating-conic-gradient(#f4ece2 0 25%,white 0 50%) 0 0/16px 16px">😍</canvas>
+        <figcaption><strong>128×128px</strong><br>작은 아이콘</figcaption>
+      </figure><figure style="margin:0;text-align:center;min-width:0">
+        <canvas width="256" height="256" aria-label="하트 눈 표정 256픽셀" style="display:block;margin:0 auto .5em;width:64px;max-width:100%;height:auto;background:repeating-conic-gradient(#f4ece2 0 25%,white 0 50%) 0 0/16px 16px">😍</canvas>
+        <figcaption><strong>256×256px</strong><br>프로필 사진</figcaption>
+      </figure><figure style="margin:0;text-align:center;min-width:0">
+        <canvas width="512" height="512" aria-label="하트 눈 표정 512픽셀" style="display:block;margin:0 auto .5em;width:128px;max-width:100%;height:auto;background:repeating-conic-gradient(#f4ece2 0 25%,white 0 50%) 0 0/16px 16px">😍</canvas>
+        <figcaption><strong>512×512px</strong><br>발표 자료</figcaption>
+      </figure>
+    </div>
+    <script>
+    (function () {{
+      var d = {{c:'😍'}};
+      var EMOJI_FONT = '"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji","Segoe UI Symbol",sans-serif';
+      document.querySelectorAll('#sample-png-row canvas').forEach(function (canvas) {{
+        var size = canvas.width;
+    var ctx = canvas.getContext('2d');
+    canvas.width = size;
+    canvas.height = size;
+    ctx.clearRect(0, 0, size, size);
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+
+
+      ctx.font = Math.round(size * 0.76) + 'px ' + EMOJI_FONT;
+      ctx.fillText(d.c, size / 2, size / 2 + size * 0.02);
+
+      }});
+    }}());
+    </script>
+    <p>위에서 😍를 고른 뒤 원하는 크기를 누르고 <strong>PNG로 저장</strong>을 선택하세요. 이 예시는 위에서 고른 이모지와 관계없이 그대로 유지됩니다.</p>
+  </section>
 
   <section class="section container prose">
     <h2>어디에 쓰나요</h2>

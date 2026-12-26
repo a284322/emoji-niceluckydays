@@ -118,6 +118,46 @@
     </div>
   </div>
 
+  <section class="section container prose" aria-labelledby="sample-png-title">
+    <h2 id="sample-png-title">😍 글자로 복사할 때와 PNG로 저장할 때</h2>
+    <p><strong>글자 예시</strong>　오늘도 고마워요 😍</p>
+    <p>글자로 붙이면 문장과 함께 크기가 바뀌고, 상대방 기기에 따라 표정이 조금 달라질 수 있습니다. PNG로 보내면 저장할 때의 그림이 그대로 보입니다.</p>
+    <p>아래는 같은 😍를 저장 기능과 같은 방식으로 그린 예시입니다. 각 변을 원본의 ¼ 크기로 표시했습니다. 바둑판은 투명한 부분입니다.</p>
+    <div id="sample-png-row" style="display:flex;gap:1rem;flex-wrap:wrap;align-items:flex-end;justify-content:space-evenly;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius-sm);padding:1rem">
+      <figure style="margin:0;text-align:center;min-width:0">
+        <canvas width="128" height="128" aria-label="하트 눈 표정 128픽셀" style="display:block;margin:0 auto .5em;width:32px;max-width:100%;height:auto;background:repeating-conic-gradient(#f4ece2 0 25%,white 0 50%) 0 0/16px 16px">😍</canvas>
+        <figcaption><strong>128×128px</strong><br>작은 아이콘</figcaption>
+      </figure><figure style="margin:0;text-align:center;min-width:0">
+        <canvas width="256" height="256" aria-label="하트 눈 표정 256픽셀" style="display:block;margin:0 auto .5em;width:64px;max-width:100%;height:auto;background:repeating-conic-gradient(#f4ece2 0 25%,white 0 50%) 0 0/16px 16px">😍</canvas>
+        <figcaption><strong>256×256px</strong><br>프로필 사진</figcaption>
+      </figure><figure style="margin:0;text-align:center;min-width:0">
+        <canvas width="512" height="512" aria-label="하트 눈 표정 512픽셀" style="display:block;margin:0 auto .5em;width:128px;max-width:100%;height:auto;background:repeating-conic-gradient(#f4ece2 0 25%,white 0 50%) 0 0/16px 16px">😍</canvas>
+        <figcaption><strong>512×512px</strong><br>발표 자료</figcaption>
+      </figure>
+    </div>
+    <script>
+    (function () {
+      var d = {c:'😍'};
+      var EMOJI_FONT = '"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji","Segoe UI Symbol",sans-serif';
+      document.querySelectorAll('#sample-png-row canvas').forEach(function (canvas) {
+        var size = canvas.width;
+    var ctx = canvas.getContext('2d');
+    canvas.width = size;
+    canvas.height = size;
+    ctx.clearRect(0, 0, size, size);
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+
+
+      ctx.font = Math.round(size * 0.76) + 'px ' + EMOJI_FONT;
+      ctx.fillText(d.c, size / 2, size / 2 + size * 0.02);
+
+      });
+    }());
+    </script>
+    <p>위에서 😍를 고른 뒤 원하는 크기를 누르고 <strong>PNG로 저장</strong>을 선택하세요. 이 예시는 위에서 고른 이모지와 관계없이 그대로 유지됩니다.</p>
+  </section>
+
   <section class="section container prose">
     <h2>어디에 쓰나요</h2>
     <p>유튜브 썸네일에 큰 이모지 하나 얹을 때, PPT 장표에 표시를 넣을 때, 블로그 글 사이에 구분 아이콘을 넣을 때 씁니다. 배경이 투명해서 어떤 색 위에 올려도 흰 테두리가 생기지 않습니다.</p>
